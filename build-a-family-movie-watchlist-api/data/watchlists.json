@@ -11,12 +11,6 @@
       "title": "Inception",
       "genre": "Sci-Fi",
       "watched": false
-    },
-    {
-      "id": 3,
-      "title": "Parent Update 1798655149744",
-      "genre": "Drama",
-      "watched": true
     }
   ],
   "2": [
@@ -45,24 +39,6 @@
       "title": "Matrix World",
       "genre": "Action",
       "watched": false
-    },
-    {
-      "id": 4,
-      "title": "Parent Movie 1798655149740",
-      "genre": "Drama",
-      "watched": false
-    },
-    {
-      "id": 5,
-      "title": "Child Movie 1798655149743",
-      "genre": "Action",
-      "watched": false
-    },
-    {
-      "id": 6,
-      "title": "Child Update 1798655149747",
-      "genre": "Action",
-      "watched": true
     }
   ],
   "4": [
